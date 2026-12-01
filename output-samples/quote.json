@@ -1,0 +1,60 @@
+{
+  "title": "Apple Inc",
+  "stock": "AAPL",
+  "exchange": "NASDAQ",
+  "full_ticker": "AAPL:NASDAQ",
+  "price": 351.33,
+  "currency": "USD",
+  "country": "US",
+  "previous_close": 354.0,
+  "price_movement": {
+    "percentage": -0.7542411,
+    "value": -2.6700134,
+    "direction": "down"
+  },
+  "after_hours": {
+    "price": 350.9,
+    "change": -0.3000183,
+    "change_percent": -0.08542662
+  },
+  "last_update": "2026-12-01T20:51:45+00:00",
+  "timezone": "America/New_York",
+  "tz_offset_seconds": -18000,
+  "market_sessions": [
+    {
+      "kind": 1,
+      "start": [
+        2026,
+        12,
+        1,
+        9,
+        30,
+        null,
+        null,
+        [
+          -18000
+        ]
+      ],
+      "end": [
+        2026,
+        12,
+        1,
+        16,
+        null,
+        null,
+        null,
+        [
+          -18000
+        ]
+      ]
+    }
+  ],
+  "other_exchanges": [],
+  "stats": {
+    "prev_close": null,
+    "day_range": null,
+    "year_range": null,
+    "market_cap": null,
+    "pe_ratio": null
+  }
+}

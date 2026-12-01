@@ -1,0 +1,28 @@
+{
+  "title": "Bitcoin (BTC / USD)",
+  "stock": "BTC-USD",
+  "exchange": null,
+  "full_ticker": "BTC-USD",
+  "price": 60509.84,
+  "currency": null,
+  "country": null,
+  "previous_close": 59542.0065,
+  "price_movement": {
+    "percentage": 1.625463,
+    "value": 967.8335,
+    "direction": "up"
+  },
+  "after_hours": null,
+  "last_update": "2026-12-01T20:51:59+00:00",
+  "timezone": null,
+  "tz_offset_seconds": 0,
+  "market_sessions": [],
+  "other_exchanges": [],
+  "stats": {
+    "prev_close": null,
+    "day_range": null,
+    "year_range": null,
+    "market_cap": null,
+    "pe_ratio": null
+  }
+}
