@@ -13,7 +13,7 @@
     "direction": "down"
   },
   "after_hours": null,
-  "last_update": "2026-12-01T20:35:21+00:00",
+  "last_update": "2026-12-01T22:48:50+00:00",
   "timezone": "Europe/Berlin",
   "tz_offset_seconds": 3600,
   "market_sessions": [
@@ -47,10 +47,10 @@
   ],
   "other_exchanges": [],
   "stats": {
-    "prev_close": null,
-    "day_range": null,
-    "year_range": null,
-    "market_cap": null,
-    "pe_ratio": null
+    "prev_close": "€192.36",
+    "day_range": "€188.02 - €193.50",
+    "year_range": "€127.50 - €219.65",
+    "market_cap": "235.57B EUR",
+    "pe_ratio": "27.40"
   }
 }

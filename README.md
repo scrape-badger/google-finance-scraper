@@ -294,21 +294,21 @@ A real response from `GET /v1/google/finance/quote`, trimmed to the first items 
   "stock": "AAPL",
   "exchange": "NASDAQ",
   "full_ticker": "AAPL:NASDAQ",
-  "price": 351.33,
+  "price": 351.19,
   "currency": "USD",
   "country": "US",
   "previous_close": 354.0,
   "price_movement": {
-    "percentage": -0.7542411,
-    "value": -2.6700134,
+    "percentage": -0.7937846,
+    "value": -2.8099976,
     "direction": "down"
   },
   "after_hours": {
-    "price": 350.9,
-    "change": -0.3000183,
-    "change_percent": -0.08542662
+    "price": 352.2,
+    "change": 1.0100098,
+    "change_percent": 0.2875964
   },
-  "last_update": "2026-12-01T20:51:45+00:00",
+  "last_update": "2026-12-02T00:08:02+00:00",
   "timezone": "America/New_York"
 }
 ```
